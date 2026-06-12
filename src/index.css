@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-purple-50: #faf7f2;
+  --color-purple-100: #f2e7d5;
+  --color-purple-200: #e5cfac;
+  --color-purple-300: #d5b27c;
+  --color-purple-400: #c29252;
+  --color-purple-500: #ac8233;
+  --color-purple-600: #967029;
+  --color-purple-700: #7a5a1f;
+  --color-purple-800: #5f4518;
+  --color-purple-900: #443111;
+  --color-purple-950: #2c1f0b;
+}
+
+:root {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Day/Night Mode transitions */
+.theme-transition {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Premium radial background glow for luxurious dark mode */
+.dark-premium-glow {
+  background: radial-gradient(circle at 50% 0%, #19253B 0%, #0a0f19 75%);
+}
+
+/* Luxury card glow effects */
+.glow-card-purple:hover {
+  box-shadow: 0 0 25px rgba(172, 130, 81, 0.15);
+  border-color: rgba(172, 130, 81, 0.3) !important;
+}
+
+.glow-card-green:hover {
+  box-shadow: 0 0 25px rgba(172, 130, 81, 0.2);
+  border-color: rgba(172, 130, 81, 0.4) !important;
+}
+
+/* Custom premium scrollbar for both dark and light modes */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #0f1624;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #19253B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
+
+/* Smooth range slider track */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(172, 130, 51, 0.2);
+  border-radius: 9999px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #AC8233;
+  border: 2px solid #AC8233;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(172, 130, 51, 0.5);
+  transition: transform 0.1s ease, background-color 0.1s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.25);
+  background: #967029;
+}
+
+/* Elegant Entry Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scale-up {
+  animation: scaleUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Staggered animation delays */
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+.delay-500 { animation-delay: 500ms; }
