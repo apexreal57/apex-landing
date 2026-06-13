@@ -77,9 +77,12 @@ function App() {
             : 'bg-white/80 text-slate-800 shadow-[0_4px_20px_rgba(15,23,42,0.04)]'
           }
         `}>
-          <div>
-            <span className="text-xl font-extrabold text-purple-500 tracking-tight">Apex Elite</span>
-            <span className="ml-1.5 text-[9px] font-bold text-slate-400 uppercase tracking-widest">Premium</span>
+          <div className="flex items-center">
+            <img 
+              src="/apex-logotipo.svg" 
+              alt="Apex Inmobiliaria" 
+              className={`h-9 w-auto object-contain transition-all duration-300 ${darkMode ? 'brightness-0 invert' : ''}`} 
+            />
           </div>
           
           <button 
