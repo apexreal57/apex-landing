@@ -81,7 +81,7 @@ function App() {
             <img 
               src="/apex-logotipo.svg" 
               alt="Apex Inmobiliaria" 
-              className={`h-9 w-auto object-contain transition-all duration-300 ${darkMode ? 'brightness-0 invert' : ''}`} 
+              className={`h-10 w-auto object-contain transition-all duration-300 ${darkMode ? 'brightness-0 invert' : ''}`} 
             />
           </div>
           
